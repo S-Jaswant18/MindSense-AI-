@@ -1,0 +1,1 @@
+<img src="{{ url_for('static', filename='images/logo.png') }}" alt="MindSense AI Logo" class="nav-logo"> 

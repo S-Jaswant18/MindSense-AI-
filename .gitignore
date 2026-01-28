@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist-info/
+.Python
+
+# Environments
+.venv/
+venv/
+ENV/
+.env/
+
+# Caches / temporary
+model_cache/
+Project/model_cache/
+temp_audio/
+Project/temp_audio/
+
+# Local data
+users.db
+Project/users.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

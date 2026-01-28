@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background Mountains -->
+    <path d="M0 1080V720L480 540L960 810L1440 630L1920 720V1080H0Z" fill="#2c1810" opacity="0.4"/>
+    <!-- Middle Mountains -->
+    <path d="M0 1080V810L480 630L960 900L1440 720L1920 810V1080H0Z" fill="#3b2218" opacity="0.6"/>
+    <!-- Front Mountains -->
+    <path d="M0 1080V900L480 720L960 990L1440 810L1920 900V1080H0Z" fill="#4a2820" opacity="0.8"/>
+    <!-- Ground -->
+    <path d="M0 1080V990L480 810L960 1080L1440 900L1920 990V1080H0Z" fill="#5a3028"/>
+</svg> 
